@@ -1,6 +1,11 @@
+#Marco was here
+#code run without errors
+#Line 21 was changed for simplicity
+
+
 def login (username_input, password_input):
     if username_input == username and password_input == password:
-        return True 
+        return True
     else:
         return False
     
@@ -8,12 +13,12 @@ def login (username_input, password_input):
 username = "student"
 password = "python123"
 
-print("welcome")
-
 username_input = input("please enter your username: ")
 password_input = input("please enter your password: ")
 
-if login(username_input, password_input) == True:
+print("welcome")
+
+if login(username_input, password_input): #changed for simplicty
     print("welcome you are in")
 else:
     print("INCORRECT")
